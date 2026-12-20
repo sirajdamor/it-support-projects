@@ -1,0 +1,19 @@
+# IT Help Desk Administration Lab (PowerShell)
+
+I practiced real-world Tier-1/Tier-2 **IT Help Desk** user lifecycle and security tasks on my `office.local` Active Directory Domain Controller (`DC01`) using PowerShell.
+
+## Tasks Completed
+1. **Password Reset:** Reset `rpatel` (Riya Patel) with a temporary password and enforced `ChangePasswordAtLogon` (`PasswordLastSet` cleared).
+2. **Account Lockout Policy:** Set domain-wide lockout policy on `office.local` to lock accounts for **15 minutes** after **3 failed login attempts**.
+3. **User Offboarding:** Disabled `vrana` (Vikas Rana), removed him from `GG-HR`, and moved the account to `OU=Disabled Users,OU=Company,DC=office,DC=local`.
+
+## Errors I Hit & Fixed
+- Fixed `-ChangePasswordAtLogin` → `-ChangePasswordAtLogon` parameter naming.
+- Resolved `-Path` bad syntax error by storing the OU distinguished name in `$it` and `$hr` variables.
+- Fixed pipeline formatting (`| Select`) in `Get-ADUser`.
+
+## Verification Screenshot
+![Help Desk Tasks Verification](08-helpdesk-tasks.png)
+
+## Tools Used
+Active Directory • Windows Server Core • PowerShell • IAM & User Offboarding
