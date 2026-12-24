@@ -17,7 +17,7 @@ I set up osTicket locally using XAMPP (Apache, MySQL, PHP) to practice how an L1
 ![Help Topics and SLA Routing](02-osticket-sla-topics.png)
 
 ### 3. Sample Closed Ticket (Internal Note & Reply)
-![Sample Resolved Ticket](03-osticket-sample-ticket.png)
+![Sample Resolved Ticket](03-osticket-sample-ticket(2).png)
 
 ## Tools Used
 osTicket, XAMPP (Apache, MySQL, PHP), Windows
