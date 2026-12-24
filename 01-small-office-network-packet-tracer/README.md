@@ -21,7 +21,8 @@ I built a segmented small-office network in Cisco Packet Tracer to practice mult
 ![Router Subinterfaces](03-router-subinterfaces.png)
 
 ### 4. Centralized DHCP Server Pools (`Server0`)
-![DHCP Server Pools](04-router-dhcp.png)
+![DHCP Server Pools](04-dhcp-server.png)
+
 
 ### 5. Inter-VLAN Connectivity (`ipconfig` & `ping 192.168.30.10`)
 ![PC Ping Test](05-pc-ping-test.png)
